@@ -20,7 +20,7 @@ const Home = () => {
         confirmOrder,
         totalOrderCount,
         calculateTotalPrice
-    } = useOrders();
+    } = useOrders(menuItems);
 
     const [isDrawerOpen, setIsDrawerOpen] = useState(false);
     const [isModalOpen, setIsModalOpen] = useState(false);
