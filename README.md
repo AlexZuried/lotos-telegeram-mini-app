@@ -73,6 +73,8 @@ Bu loyiha MIT litsenziyasi ostida tarqatiladi. Batafsil ma'lumot uchun LICENSE f
 ## About the Project
 Lotos Telegram Mini App is an application that allows users to order food through Telegram. Created using TypeScript, JavaScript, and SCSS, this app provides users with a convenient interface and easy viewing of menu items.
 
+## New changes for deploying
+
 ## Key Features
 - **Menu Viewing**: Users can browse various categories of food.
 - **Order Management**: Add products to cart, review, and modify orders before payment.
